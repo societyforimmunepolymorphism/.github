@@ -5,6 +5,8 @@ One stylesheet for every Society for Immune Polymorphism web surface (HFX Submit
 Files:
 
 - `sip.css`: tokens (CSS custom properties) and components. Plain CSS. No build step, no web fonts, no CDN.
+- `ecosystem.json`: canonical labels and default destinations for the shared public navigation.
+- `ecosystem-nav.html`: copyable static navigation example.
 - `ficus.svg`: the small ficus mark (pot plus three leaves) for footers.
 - `preview.html`: static page that exercises every component. Open it in a browser next to `sip.css`.
 
@@ -87,3 +89,9 @@ Apps copy `sip.css` into their own static files and serve it themselves. Nothing
 2. Keep the header comment and add one line under it: `Vendored from societyforimmunepolymorphism/.github@<commit-sha> (v<version>)`.
 3. Put app-specific rules in a separate file loaded after `sip.css`.
 4. To update, copy again from a newer commit, update the commit line, and review the diff. The `Version:` line in the file header follows semantic versioning: a minor bump adds components or tokens, a major bump renames or removes them.
+
+## Ecosystem navigation
+
+Copy `ecosystem-nav.html` above the site header and use the labels and order in `ecosystem.json`. Set `aria-current="true"` on the current service (or `page` for the exact page); remove it from the example when it does not apply. Keep this navigation public and give each application a single configurable value for each external destination.
+
+The White Paper and Documentation destinations are planned PHYCUS routes and may not yet be available; the white paper has not been published here. Update the configuration and copied markup when destinations change.

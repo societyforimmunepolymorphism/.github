@@ -21,9 +21,13 @@ Our goal is to provide an integrated, open-source platform for preparing, valida
 | [HFX Submit](https://github.com/societyforimmunepolymorphism/hfx-submit) | Submission platform under development for researchers and AI agents |
 | [PHYCUS](https://github.com/societyforimmunepolymorphism/phycus) | Public Haplotype Frequency Curation Service, developed in collaboration with NMDP |
 
+### Explore and contribute
+
+[Explore data in PHYCUS](https://societyforimmunepolymorphism.github.io/phycus/) · [HFX Submit](https://submit.immunepolymorphismsociety.org/) · [White paper](https://societyforimmunepolymorphism.github.io/phycus/white-paper/) (planned route; not yet published)
+
 ### Explore frequency data
 
-- [PHYCUS Public Data Catalog](https://nmdp-bioinformatics.github.io/phycus/)
+- [PHYCUS Public Data Catalog](https://societyforimmunepolymorphism.github.io/phycus/)
 - [SIP Zenodo Community](https://zenodo.org/communities/sip)
 
 ### Strategic goals
